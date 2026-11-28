@@ -90,7 +90,9 @@ else:
     elif grafico_seleccionado == 'Gráfico_2':
         st.subheader("📊 Gráfico 2: Familias lingüísticas")
         texto_6 = """
-        Interpretación del Gráfico 2
+        Pude notar que Sociedad tuvo un mejor desempeño jugando como local lo más usual fue anotar entre 2 y 3 goles por partido. 
+        Cuando jugó como visitante recibió principalmente 1 gol. Asimismo solo en una ocasión logró mantener su arco en cero.
+        Esto demuestra que tuvo una mayor capacidad para anotar como local
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_6}</div>", unsafe_allow_html=True)
     
