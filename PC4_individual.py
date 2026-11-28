@@ -84,7 +84,7 @@ else:
     
     # Aquí debes poner tus 3 gráficos y tu mapa en la lista 
     # y aumentar la estructura condicional como sea necesaria
-    graficos = ['Gráfico_1', 'Gráfico_2', "Gráfico_3", "Gráfico_4",'Mapa_1'] 
+    graficos = ['Nube de palabras', 'Histograma', "Gráfico circular", "Gráfico de barras",'Mapa'] 
     grafico_seleccionado = st.selectbox('Selecciona un gráfico', graficos)
     
     if grafico_seleccionado == 'Nube de palabras':
