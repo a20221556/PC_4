@@ -83,11 +83,13 @@ else:
     if grafico_seleccionado == 'Gráfico_1':
         st.subheader("Gráfico 1: Nube de palabras que cuentan")
         texto_5 = """ 
-        Para realizar el análisis del primer capítulo de Orgullo y Prejuicio, decidí convertir todas las palabras a minúsculas.     
-        También eliminé los signos de puntuación, como puntos, comas, guiones y signos de interrogación, ya que no son necesarios para el conteo de palabras.
-        Por otro lado, seleccioné como stopwords los artículos, preposiciones, conjunciones y otras palabras que aparecen frecuentemente, pero que no aportan información    
-        importante para identificar los temas principales del capítulo. De esta manera, las palabras con mayor frecuencia destacan visualmente en la nube y ayudan a identificar los temas y conceptos que tienen más presencia en el capitulo. 
-        Finalmente, elegí un fondo crema y una paleta de tonos rosados y vino para personalizar la presentación del gráfico por que son colores que me gustan mucho.
+        Para realizar el análisis del primer capítulo de *Orgullo y prejuicio*, decidí convertir todas las palabras a minúsculas. 
+        También eliminé los signos de puntuación, como puntos, comas, guiones y signos de interrogación, ya que no eran necesarios 
+        para el conteo de palabras.Por otro lado, seleccioné como *stopwords* los artículos, preposiciones, conjunciones y otras 
+        palabras que aparecen frecuentemente, pero que no aportan información relevante para identificar los temas principales 
+        del capítulo.De esta manera, las palabras con mayor frecuencia destacan visualmente en la nube y ayudan a identificar 
+        los temas y conceptos más presentes en el texto. Finalmente, elegí un fondo crema y una paleta de tonos rosados y vino 
+        para personalizar la presentación del gráfico, porque son colores que me gustan mucho.
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_5}</div>", unsafe_allow_html=True)
 
