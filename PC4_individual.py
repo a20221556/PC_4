@@ -41,10 +41,18 @@ elif  opciones == 'Experiencia':
     st.markdown("<h1 style='text-align: center; font-size: 50 px; color: black'> My Coding Diary </h1>", unsafe_allow_html=True)
 
     texto_3 = """
-   Al principio, sinceramene me sentí bastante perdida. Me ha costado muchísimo aprender programación porque era algo nuevo para mí y muchas veces no entendía lo que estaba haciendo. Me sentía confundida, sobre todo cuando aparecían códigos, errores o ejercicios que no sabía como resolver. Hubo momentos en los que me frustré porque sentía que no avanzaba, pero poco a poco fui tratando de entenderlo y tener mas paciencia en mi proceso.
-   La programación me ha enseñado a tener mas opaciencia, a ser perseverante y sobre todo, a no rendirme cuando algo no me sale a la primera. También he aprendido que los problemas se pueden resolver paso a paso y que equivocarse es parte del proceso. Me ha ayudado a desarrollar una forma mas lógica y estructurada de pensar.
-   Lo que mas me gusta de programar es que puedes crear cosas desde cero y encontrar muchas maneras de resolver un mismo problema. Aunque todavía me cuesta bastante descubrir cómo unas cuantas líneas de código pueden convertirse en algo que funciona y que puede ser útil.
-   En el futuro me gustaría poder aplicar la programación a proyectos relacionados con la publicidad y la comunicación. Me gustaría desarrollar aplicaciones, plataformas digitales o herramientas que ayuden a las personas y que respondan a necesidades reales. El aprender de programación considero que me puede complementar mucho en mi carrera y abrirme muchas oportunidades.
+   Al principio, sinceramente me sentí bastante perdida. Me ha costado muchísimo aprender programación porque era algo nuevo
+   para mí y muchas veces no entendía lo que estaba haciendo. Me sentía confundida, sobre todo cuando aparecían códigos, errores 
+   o ejercicios que no sabía cómo resolver. Hubo momentos en los que me frustré porque sentía que no avanzaba, pero poco a poco 
+   fui tratando de entenderlo y tener más paciencia en mi proceso.
+   La programación me ha enseñado a tener más paciencia, a ser perseverante y sobre todo, a no rendirme cuando algo no me sale a la primera.
+   También he aprendido que los problemas se pueden resolver paso a paso y que equivocarse es parte del proceso. 
+   Me ha ayudado a desarrollar una forma mas lógica y estructurada de pensar.
+   Lo que más me gusta de programar es que puedes crear cosas desde cero y encontrar muchas maneras de resolver un mismo problema. 
+   Aunque todavía me cuesta bastante descubrir cómo unas cuantas líneas de código pueden convertirse en algo que funciona y que puede ser útil.
+   En el futuro me gustaría poder aplicar la programación a proyectos relacionados con la publicidad y la comunicación. 
+   Me gustaría desarrollar aplicaciones, plataformas digitales o herramientas que ayuden a las personas y que respondan a necesidades reales.
+   Aprender programación considero que podrá complementar mucho en mi carrera y de esta manera me abrirá muchas oportunidades.
    """
     st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_3}</div>", unsafe_allow_html=True)
     
