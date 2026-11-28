@@ -116,13 +116,15 @@ else:
     elif grafico_seleccionado == 'Gráfico_4':
         st.subheader("📊 Gráfico 2: Familias lingüísticas")
         texto_8 = """
-        Interpretación del Gráfico 2
+        Al comparar los equipos he podido observar que el equipo Sociedad tiene un promedio de 3 tarjetas amarillas 
+        por partido cuando juega como invitado. A comparacion de varios equipos que presentan un promedio de 2 tarjetas.
+        Asi es como sociedad se encuentra entre los equipos que reciben más tarjetas amarillas jugando fuera de casa.
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_8}</div>", unsafe_allow_html=True)
     
         col1, col2, col3 = st.columns([1, 7, 1])
         with col2:
-            st.image("histograma.png", width=800)
+            st.image("barras.png", width=800)
     
     else:
         st.subheader("🗺️ Mapa 1: Distribución geográfica")
