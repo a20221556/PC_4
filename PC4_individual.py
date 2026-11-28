@@ -87,7 +87,7 @@ else:
     graficos = ['Gráfico_1', 'Gráfico_2', "Gráfico_3", "Gráfico_4",'Mapa_1'] 
     grafico_seleccionado = st.selectbox('Selecciona un gráfico', graficos)
     
-    if grafico_seleccionado == 'Gráfico_1':
+    if grafico_seleccionado == 'Nube de palabras':
         st.subheader("Gráfico 1: Palabras que cuentan")
         texto_5 = """ 
         Para realizar el análisis del primer capítulo de Orgullo y prejuicio, decidí convertir todas las palabras a minúsculas. 
@@ -104,7 +104,7 @@ else:
         with col2:
                 st.image("nube.png", width=800)
 
-    elif grafico_seleccionado == 'Gráfico_2':
+    elif grafico_seleccionado == 'Histograma':
         st.subheader("Gráfico 2: Histograma de goles")
         texto_6 = """
         Pude notar que Sociedad tuvo un mejor desempeño jugando como local, ya que lo más habitual fue anotar
@@ -118,7 +118,7 @@ else:
         with col2:
             st.image("histograma.png", width=800)
 
-    elif grafico_seleccionado == 'Gráfico_3':
+    elif grafico_seleccionado == 'Gráfico Circular':
         st.subheader("Gráfico 3: Resultados en porciones  ")
         texto_7 = """
         He podido notar que Sociedad consiguió 8 victorias jugando como local, lo que representa el 42.1 % 
@@ -132,7 +132,7 @@ else:
         with col2:
             st.image("pastel.png", width=800)
 
-    elif grafico_seleccionado == 'Gráfico_4':
+    elif grafico_seleccionado == 'Gráfico de barras':
         st.subheader("Gráfico 4: Barras de una temporada intensa")
         texto_8 = """
         Al comparar los equipos, pude observar que Sociedad tiene un promedio de 3 tarjetas 
