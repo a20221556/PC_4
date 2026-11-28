@@ -88,7 +88,7 @@ else:
     grafico_seleccionado = st.selectbox('Selecciona un gráfico', graficos)
     
     if grafico_seleccionado == 'Nube de palabras':
-        st.subheader("Gráfico 1: Palabras que cuentan")
+        st.subheader("Gráfico 1: Las palabras que cuentan una historia")
         texto_5 = """ 
         Para realizar el análisis del primer capítulo de Orgullo y prejuicio, decidí convertir todas las palabras a minúsculas. 
         También eliminé los signos de puntuación, como puntos, comas, guiones y signos de interrogación, ya que no eran necesarios 
@@ -105,7 +105,7 @@ else:
                 st.image("nube.png", width=800)
 
     elif grafico_seleccionado == 'Histograma':
-        st.subheader("Gráfico 2: Histograma de goles")
+        st.subheader("Gráfico 2: El desempeño de Sociedad en casa y de visita")
         texto_6 = """
         Pude notar que Sociedad tuvo un mejor desempeño jugando como local, ya que lo más habitual fue anotar
         entre 2 y 3 goles por partido. En cambio, cuando jugó como visitante, recibió principalmente 1 gol. 
@@ -119,7 +119,7 @@ else:
             st.image("histograma.png", width=800)
 
     elif grafico_seleccionado == 'Gráfico Circular':
-        st.subheader("Gráfico 3: Resultados en porciones  ")
+        st.subheader("Gráfico 3: Entre victorias y tropiezos")
         texto_7 = """
         He podido notar que Sociedad consiguió 8 victorias jugando como local, lo que representa el 42.1 % 
         de sus partidos. También obtuvo 5 empates y 6 derrotas. Aunque las victorias fueron el resultado más frecuente,
@@ -133,7 +133,7 @@ else:
             st.image("pastel.png", width=800)
 
     elif grafico_seleccionado == 'Gráfico de barras':
-        st.subheader("Gráfico 4: Barras de una temporada intensa")
+        st.subheader("Gráfico 4: Amarillas que hacen la diferencia")
         texto_8 = """
         Al comparar los equipos, pude observar que Sociedad tiene un promedio de 3 tarjetas 
         amarillas por partido cuando juega como visitante, a diferencia de varios equipos que presentan 
