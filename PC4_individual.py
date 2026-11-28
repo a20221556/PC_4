@@ -29,7 +29,7 @@ if opciones == 'Presentación':
     col1.image("foto blog.jpeg", caption='Antonella', width=300)
 
     texto = """
-    Mi nombre es Antonella y estudio Publicidad en la PUCP. Me gusta mucho todo lo relacionado con la moda, belleza, redes sociales y la creación de contenido.
+    Mi nombre es Antonella, soy de Lima y estudio Publicidad en la PUCP. Me gusta mucho todo lo relacionado con la moda, belleza, redes sociales y la creación de contenido.
     Elegí mi carrera porque me gusta que puedo ser creativa y conocer diferentes formas de comunicar ideas para conectar con las personas.
     En un futuro me encantaría poder desarrollar proyectos propios, trabajar con marcas, crear contenido y realizar todo lo que me apasiona.
     En mi tiempo libre suelo pasar tiempo con la gente que quiero, hacer planes divertidos, conocer nuevos lugares, disfrutar de las pequeñas cosas de la vida y siempre tener algo nuevo por hacer.
