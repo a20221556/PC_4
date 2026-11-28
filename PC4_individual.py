@@ -109,7 +109,7 @@ else:
     
         col1, col2, col3 = st.columns([1, 7, 1])
         with col2:
-            st.image("nube.png", width=800)
+            st.image("pastel.png", width=800)
 
     elif grafico_seleccionado == 'Gráfico_4':
         st.subheader("📊 Gráfico 2: Familias lingüísticas")
