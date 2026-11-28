@@ -128,9 +128,10 @@ else:
     elif grafico_seleccionado == 'Gráfico_4':
         st.subheader("Gráfico 4: Barras de una temporada intensa")
         texto_8 = """
-        Al comparar los equipos he podido observar que el equipo Sociedad tiene un promedio de 3 tarjetas amarillas 
-        por partido cuando juega como invitado. A comparacion de varios equipos que presentan un promedio de 2 tarjetas.
-        Asi es como sociedad se encuentra entre los equipos que reciben más tarjetas amarillas jugando fuera de casa.
+        Al comparar los equipos, pude observar que Sociedad tiene un promedio de 3 tarjetas 
+        amarillas por partido cuando juega como visitante, a diferencia de varios equipos que presentan 
+        un promedio de 2 tarjetas. De esta manera, Sociedad se encuentra entre los equipos que reciben más 
+        tarjetas amarillas cuando juegan fuera de casa.
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_8}</div>", unsafe_allow_html=True)
     
@@ -141,11 +142,14 @@ else:
     else:
         st.subheader("Mapa 1: El origen detrás de la pista")
         texto_9 = """
-        En este trabajo logramos analizar la información de los pilotos Nico Rosberg y Lewis Hamilton durante la temporada 2016 de Fórmula 1 
-        utilizando Python y la base de datos que se nos proporcionó. Pude calcular los puntajes totales de ambos pilotos y se creó un mapa 
-        interactivo con la librería Folium en el que se representó informacion mas especifica como sus ciudades de nacimiento. 
-        Además incorporé marcadores personalizados con ventanas emergentes para msotrar sus fotografías, escuderías y puntajes. 
-        De esta manera se logró combinar el análisis de datos con la representación geográfica para asi facilitar la visualización de la información detallada y precisa ambos pilotos.
+        En este trabajo logramos analizar la información de los pilotos Nico Rosberg y 
+        Lewis Hamilton durante la temporada 2016 de Fórmula 1, utilizando Python y la base 
+        de datos que se nos proporcionó. Pude calcular los puntajes totales de ambos pilotos y 
+        crear un mapa interactivo con la librería Folium, en el que se representó información más
+        específica, como sus ciudades de nacimiento.Además, incorporé marcadores personalizados con ventanas
+        emergentes para mostrar sus fotografías, escuderías y puntajes. De esta manera, logramos combinar
+        el análisis de datos con la representación geográfica, facilitando la visualización de información 
+        detallada sobre ambos pilotos.
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_9}</div>", unsafe_allow_html=True)
             
