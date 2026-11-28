@@ -81,7 +81,7 @@ else:
     grafico_seleccionado = st.selectbox('Selecciona un gráfico', graficos)
     
     if grafico_seleccionado == 'Gráfico_1':
-        st.subheader("Gráfico 1: Nube de palabras que cuentan")
+        st.subheader("Gráfico 1: Palabras que cuentan")
         texto_5 = """ 
         Para realizar el análisis del primer capítulo de Orgullo y prejuicio, decidí convertir todas las palabras a minúsculas. 
         También eliminé los signos de puntuación, como puntos, comas, guiones y signos de interrogación, ya que no eran necesarios 
