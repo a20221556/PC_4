@@ -118,10 +118,13 @@ else:
         with col2:
             st.image("histograma.png", width=800)
 
-    elif grafico_seleccionado == 'Gráfico Circular':
+    elif grafico_seleccionado == 'Gráfico circular':
         st.subheader("Gráfico 3: Entre victorias y tropiezos")
         texto_7 = """
-        
+        He podido notar que Sociedad consiguió 8 victorias jugando como local, lo que representa el 42.1 % 
+        de sus partidos. También obtuvo 5 empates y 6 derrotas. Aunque las victorias fueron el resultado más frecuente,
+        la diferencia con las derrotas fue pequeña, lo que demuestra que el equipo no mantuvo una regularidad en sus
+        resultados cuando jugó como local.
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_7}</div>", unsafe_allow_html=True)
     
