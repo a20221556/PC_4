@@ -73,7 +73,7 @@ else:
     grafico_seleccionado = st.selectbox('Selecciona un gráfico', graficos)
     
     if grafico_seleccionado == 'Gráfico_1':
-        st.subheader("📊 Gráfico 1: Lenguas aisladas")
+        st.subheader("📊 Gráfico 1: Nube de palabras")
         texto_5 = """ 
         Para realizar el análisis del primer capítulo de Orgullo y Prejuicio, decidí convertir todas las palabras a minúsculas.     
         También eliminé los signos de puntuación, como puntos, comas, guiones y signos de interrogación, ya que no son necesarios para el conteo de palabras.
@@ -88,7 +88,7 @@ else:
                 st.image("nube.png", width=800)
 
     elif grafico_seleccionado == 'Gráfico_2':
-        st.subheader("📊 Gráfico 2: Familias lingüísticas")
+        st.subheader("📊 Gráfico 2: Histograma")
         texto_6 = """
         Pude notar que Sociedad tuvo un mejor desempeño jugando como local lo más usual fue anotar entre 2 y 3 goles por partido. 
         Cuando jugó como visitante recibió principalmente 1 gol. Asimismo solo en una ocasión logró mantener su arco en cero.
@@ -101,7 +101,7 @@ else:
             st.image("histograma.png", width=800)
 
     elif grafico_seleccionado == 'Gráfico_3':
-        st.subheader("📊 Gráfico 2: Familias lingüísticas")
+        st.subheader("📊 Gráfico 3: Gráfico pastel")
         texto_7 = """
         He podido notar que Sociedad consiguió 8 victorias como local lo que representa el 42.1% de sus partidos. 
         También obtuvo 5 empates y 6 derrotas aunque las victorias fueron el resultado más frecuente la diferencia 
@@ -114,7 +114,7 @@ else:
             st.image("pastel.png", width=800)
 
     elif grafico_seleccionado == 'Gráfico_4':
-        st.subheader("📊 Gráfico 2: Familias lingüísticas")
+        st.subheader("📊 Gráfico 2: Barras")
         texto_8 = """
         Al comparar los equipos he podido observar que el equipo Sociedad tiene un promedio de 3 tarjetas amarillas 
         por partido cuando juega como invitado. A comparacion de varios equipos que presentan un promedio de 2 tarjetas.
