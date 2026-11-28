@@ -22,7 +22,7 @@ opciones = option_menu(
     menu_icon="cast", default_index=0, orientation="horizontal")
 
 if opciones == 'Presentación':
-    st.markdown("<h1 style='text-align: center; font-size: 50 px; color: black'>Nombre del blog</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align: center; font-size: 50 px; color: black'>The Girl Behind</h1>", unsafe_allow_html=True)
 
     col1, col2 = st.columns(2)
     
@@ -38,7 +38,7 @@ if opciones == 'Presentación':
     
 elif  opciones == 'Experiencia':
 
-    st.markdown("<h1 style='text-align: center; font-size: 50 px; color: black'> Lo que aprendí en el camino 💻</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align: center; font-size: 50 px; color: black'> My Coding Diary 💻</h1>", unsafe_allow_html=True)
 
     texto_3 = """
    Al principio, sinceramene me sentí bastante perdida. Me ha costado muchísimo aprender programación porque era algo nuevo para mí y muchas veces no entendía lo que estaba haciendo. Me sentía confundida, sobre todo cuando aparecían códigos, errores o ejercicios que no sabía como resolver. Hubo momentos en los que me frustré porque sentía que no avanzaba, pero poco a poco fui tratando de entenderlo y tener mas paciencia en mi proceso.
@@ -65,7 +65,7 @@ elif  opciones == 'Experiencia':
        
 else:
 
-    st.markdown("<h1 style='text-align: center;font-size: 50 px; color: black'>Nombre a la sección</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align: center;font-size: 50 px; color: black'>The Visual Edit</h1>", unsafe_allow_html=True)
     
     # Aquí debes poner tus 3 gráficos y tu mapa en la lista 
     # y aumentar la estructura condicional como sea necesaria
