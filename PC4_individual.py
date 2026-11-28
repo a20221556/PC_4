@@ -87,7 +87,7 @@ else:
         También eliminé los signos de puntuación, como puntos, comas, guiones y signos de interrogación, ya que no son necesarios para el conteo de palabras.
         Por otro lado, seleccioné como stopwords los artículos, preposiciones, conjunciones y otras palabras que aparecen frecuentemente, pero que no aportan información    
         importante para identificar los temas principales del capítulo. De esta manera, las palabras con mayor frecuencia destacan visualmente en la nube y ayudan a identificar los temas y conceptos que tienen más presencia en el capitulo. 
-        Finalmente, elegí un fondo crema y una paleta de tonos rosados y vino para personalizar la presentación del gráfico por que son colores que me gustan mucho
+        Finalmente, elegí un fondo crema y una paleta de tonos rosados y vino para personalizar la presentación del gráfico por que son colores que me gustan mucho.
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_5}</div>", unsafe_allow_html=True)
 
@@ -100,7 +100,7 @@ else:
         texto_6 = """
         Pude notar que Sociedad tuvo un mejor desempeño jugando como local lo más usual fue anotar entre 2 y 3 goles por partido. 
         Cuando jugó como visitante recibió principalmente 1 gol. Asimismo solo en una ocasión logró mantener su arco en cero.
-        Esto demuestra que tuvo una mayor capacidad para anotar como local
+        Esto demuestra que tuvo una mayor capacidad para anotar como local.
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_6}</div>", unsafe_allow_html=True)
     
