@@ -103,7 +103,9 @@ else:
     elif grafico_seleccionado == 'Gráfico_3':
         st.subheader("📊 Gráfico 2: Familias lingüísticas")
         texto_7 = """
-        Interpretación del Gráfico 2
+        He podido notar que Sociedad consiguió 8 victorias como local lo que representa el 42.1% de sus partidos. 
+        También obtuvo 5 empates y 6 derrotas aunque las victorias fueron el resultado más frecuente la diferencia 
+        con las derrotas fue pequeña lo que demuestra que el equipo no mantuvo una regularidad en casa jugando como local.
         """
         st.markdown(f"<div style='text-align: justify; font-size: 18px;'>{texto_7}</div>", unsafe_allow_html=True)
     
