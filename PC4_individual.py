@@ -38,7 +38,7 @@ if opciones == 'Presentación':
     
 elif  opciones == 'Experiencia':
 
-    st.markdown("<h1 style='text-align: center; font-size: 50 px; color: black'> My Coding Diary 💻</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align: center; font-size: 50 px; color: black'> My Coding Diary </h1>", unsafe_allow_html=True)
 
     texto_3 = """
    Al principio, sinceramene me sentí bastante perdida. Me ha costado muchísimo aprender programación porque era algo nuevo para mí y muchas veces no entendía lo que estaba haciendo. Me sentía confundida, sobre todo cuando aparecían códigos, errores o ejercicios que no sabía como resolver. Hubo momentos en los que me frustré porque sentía que no avanzaba, pero poco a poco fui tratando de entenderlo y tener mas paciencia en mi proceso.
